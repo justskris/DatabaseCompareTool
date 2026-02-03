@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DatabaseCompare.Core/DatabaseCompare.Core.csproj" />
+    <Project Path="src/DatabaseCompare.Database/DatabaseCompare.Database.csproj" />
+    <Project Path="src/DatabaseCompare.UI/DatabaseCompare.UI.csproj" />
+  </Folder>
+</Solution>

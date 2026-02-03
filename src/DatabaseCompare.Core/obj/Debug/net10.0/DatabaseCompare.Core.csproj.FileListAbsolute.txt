@@ -1,0 +1,13 @@
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\bin\Debug\net10.0\DatabaseCompare.Core.deps.json
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\bin\Debug\net10.0\DatabaseCompare.Core.dll
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\bin\Debug\net10.0\DatabaseCompare.Core.pdb
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\obj\Debug\net10.0\DatabaseCompare.Core.csproj.AssemblyReference.cache
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\obj\Debug\net10.0\DatabaseCompare.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\obj\Debug\net10.0\DatabaseCompare.Core.AssemblyInfoInputs.cache
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\obj\Debug\net10.0\DatabaseCompare.Core.AssemblyInfo.cs
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\obj\Debug\net10.0\DatabaseCompare.Core.csproj.CoreCompileInputs.cache
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\obj\Debug\net10.0\DatabaseCompare.Core.sourcelink.json
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\obj\Debug\net10.0\DatabaseCompare.Core.dll
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\obj\Debug\net10.0\refint\DatabaseCompare.Core.dll
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\obj\Debug\net10.0\DatabaseCompare.Core.pdb
+D:\coding\dotnet\DatabaseCompareTool\src\DatabaseCompare.Core\obj\Debug\net10.0\ref\DatabaseCompare.Core.dll
